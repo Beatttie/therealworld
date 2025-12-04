@@ -1,0 +1,83 @@
+
+
+/*general font and color settings*/
+body {
+    background-color: rgb(86, 58, 9);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 32px;
+    color: silver;
+}
+
+#homefont{
+    font-family: 'Courier New';
+}
+
+
+/*changing link color*/
+a{
+    color:rgb(0, 0, 0);
+  }
+
+  /*changing text color for elements with this class*/
+.color {
+    color:rgb(27, 38, 59);
+  }
+
+/*mcmaster image settings*/
+img{
+    margin:30px;
+}
+
+/*centers text on navbar*/
+#navbar{
+    text-align:center;
+}
+
+
+/*settings for max width of webpage*/
+.container{
+    width:100%;
+    max-width:1500px;
+    margin:auto;   
+}
+
+/*centering and sizing for text on main home page*/
+#hometitle{
+    padding:150px;
+    text-align:center;
+    font-size:25px;
+}
+
+
+/*groups elements into a flex box*/
+#flex1{
+    display: flex;
+}
+
+/*changes individual element style in the flex box, used in navigation bar at top of screen*/
+.flex1{
+    margin-left:100px;
+    margin-right:3px;
+    padding:15px;
+    background-color: rgb(129, 82, 28);
+    border: 2px solid black;
+    justify-content:center;
+    align-items:center;
+    width: 20%;
+}
+
+/*handles dynamic resizing of webpage*/
+@media(max-width:480px){
+    #flex1 {
+        flex-direction: column;
+        align-items: center;
+    }
+    .flex1 {
+        width: 90%;
+    }
+}
+
+
+
+
+
